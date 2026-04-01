@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Renewable Advisor</title>
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 20px; color: #333; }
+        .header { border-bottom: 2px solid #0078d4; margin-bottom: 15px; }
+        h2 { color: #0078d4; font-size: 18px; }
+        .btn { width: 100%; padding: 12px; background: #0078d4; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .btn:hover { background: #005a9e; }
+        #status { margin-top: 10px; font-size: 12px; color: #666; font-style: italic; }
+        #result { margin-top: 20px; padding: 10px; background: #f3f2f1; border-radius: 4px; white-space: pre-wrap; font-size: 13px; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2>Renewable Legal Aide</h2>
+    </div>
+    <p>Highlight a complex clause or vendor redline, then click below:</p>
+    <button id="run-check" class="btn">Analyze with Policy</button>
+    <div id="status">Ready.</div>
+    <div id="result">Results will appear here...</div>
+
+    <script src="taskpane.js"></script>
+</body>
+</html>
